@@ -11,4 +11,4 @@ please wait.
 2. [VSTeP/NGTのテストフレームの考え方](http://togetter.com/li/583696)
 
 ## Others
-1.[プチReverseVSTeP](https://speakerdeck.com/johniojohnny/putireversevstep)
+1. [プチReverseVSTeP](https://speakerdeck.com/johniojohnny/putireversevstep)
