@@ -9,3 +9,6 @@ please wait.
 ## togetter
 1. [VSTePにおけるテストケースの粒度について](http://togetter.com/li/748625)
 2. [VSTeP/NGTのテストフレームの考え方](http://togetter.com/li/583696)
+
+## Others
+1.[プチReverseVSTeP](https://speakerdeck.com/johniojohnny/putireversevstep)
