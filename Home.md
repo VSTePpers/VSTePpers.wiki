@@ -1,7 +1,4 @@
-Welcome to the VSTeP wiki!
-
-I'm not sure what shoud i write to. 
-please wait.
+Welcome to the VSTeP wiki! 
 
 ## Slides
 1. [テスト観点に基づくテスト開発方法論 VSTePの概要](https://www.slideshare.net/YasuharuNishi/vs-te-p130510)
